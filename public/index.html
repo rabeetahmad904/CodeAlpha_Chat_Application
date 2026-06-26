@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real-Time Chat Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="chat-container">
+    <header>
+      <h2>⚡ Real-Time Chat Studio</h2>
+    </header>
+
+    <div id="username-screen" class="screen">
+      <h3>Enter your display name to join:</h3>
+      <input type="text" id="username-input" placeholder="e.g., Alice, Bob..." autocomplete="off">
+      <button id="join-btn">Join Chatroom</button>
+    </div>
+
+    <div id="chat-screen" class="screen hidden">
+      <div id="messages-display"></div>
+      <form id="chat-form">
+        <input type="text" id="message-input" placeholder="Type a message..." autocomplete="off" required>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>
